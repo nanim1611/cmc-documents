@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hướng dẫn làm điểm trên IU | CMC Writing Assessment Hub</title>
+<style>
+:root{--blue:#075385;--cyan:#167aa0;--bg:#f3f6fb;--ink:#1a3147;--line:#d9e3eb;--light:#eaf4fb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:15.5px/1.7 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:linear-gradient(110deg,#064373,#0c7291);color:#fff;padding:26px max(24px,calc((100% - 1160px)/2))}header a{color:#fff;text-decoration:none}header p{opacity:.88;margin:8px 0 0}
+h1{font-size:clamp(24px,3vw,34px);line-height:1.3;margin:7px 0}h2{font-size:21px;margin:0 0 12px}h3{font-size:17px;margin:15px 0 6px}
+.layout{max-width:1190px;padding:24px 18px 65px;margin:auto;display:grid;grid-template-columns:250px minmax(0,1fr);gap:24px}
+aside{position:sticky;top:14px;height:max-content;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+aside a{display:block;color:#174969;text-decoration:none;padding:8px 9px;border-radius:7px;font-size:14px}aside a:hover{background:var(--light)}
+main{min-width:0}.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:24px;margin-bottom:18px;box-shadow:0 4px 14px #1234  }
+.note{background:#eff7fd;border-left:4px solid #1686b6;padding:12px 15px;margin:14px 0;border-radius:4px}
+.warning{background:#fff8e8;border-left-color:#d49a2d}
+.steps{padding-left:23px}.steps li{padding:5px 0}
+.route{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:12px 0 14px}.route span{background:#e7f3f9;color:#075385;font-weight:600;border-radius:6px;padding:5px 9px}.route b{color:#789}
+small,.muted{color:#617385}code{font:14px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0d2e47;color:#fff;border-radius:9px;padding:16px;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid #d6e0e8;padding:9px;text-align:left;vertical-align:top}th{background:#eaf3f9}
+.badge{display:inline-block;background:#dceffa;color:#125782;border-radius:50px;padding:3px 9px;font-size:12px;font-weight:700}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}button,.btn{border:0;cursor:pointer;background:#075385;color:#fff;border-radius:8px;padding:10px 15px;font-weight:600;text-decoration:none;display:inline-block}button.secondary{background:#e9f2f8;color:#144e73}
+.check{display:block;margin:10px 0;padding:9px 11px;border:1px solid #dce5ed;border-radius:8px}input[type=checkbox]{width:17px;height:17px;vertical-align:middle;margin-right:7px}
+.number{width:31px;height:31px;border-radius:100%;background:#075385;color:white;display:inline-flex;align-items:center;justify-content:center;margin-right:8px}
+footer{color:#667988;font-size:13px;text-align:center;padding:8px}
+@media(max-width:800px){.layout{display:block}aside{position:static;margin-bottom:18px}.panel{padding:18px}header{padding:24px 18px}}
+@media print{header{color:#000;background:white;padding:10px}.layout{display:block}aside,.actions,footer{display:none}.panel{box-shadow:none;break-inside:avoid;border-color:#ccc}body{background:#fff}a{color:#000}}
+</style></head><body>
+<header><a href="index.html">← Quay về CMC Writing Assessment Hub</a><h1>Hướng dẫn chi tiết quy trình làm điểm</h1><p>Từ IU → điểm danh → Cambridge One → file Excel “Làm điểm” → nhập điểm lại IU</p></header>
+<div class="layout"><aside><b>Mục lục thao tác</b>
+<a href="#overview">Tổng quan & tài liệu cần có</a>
+<a href="#step1">01 · Tải bảng điểm IU</a>
+<a href="#step2">02 · Điểm chuyên cần CC</a>
+<a href="#step3">03 · Điểm bài tập BT</a>
+<a href="#step4">04 · Điểm KTGK</a>
+<a href="#step5">05 · Tổng hợp Excel</a>
+<a href="#step6">06 · Nhập điểm vào IU</a>
+<a href="#checklist">Kiểm tra trước khi lưu</a>
+<a href="#reference">Đối chiếu với tài liệu Word</a>
+</aside><main>
+<section class="panel" id="overview"><span class="badge">Quy trình theo file “Cách làm điểm(1).docx”</span>
+<h2>Tổng quan</h2><p>Mục tiêu: sử dụng bảng điểm lấy từ IU, báo cáo chuyên cần, dữ liệu Cambridge One và điểm kiểm tra giữa kỳ để hoàn thiện bảng điểm trong mẫu Excel “Làm điểm”, sau đó nhập ngược vào IU.</p>
+<h3>Các tệp cần chuẩn bị</h3>
+<ul><li><b>Bảng điểm IU</b> của đúng lớp, học kỳ và học phần, tải về và đặt tên theo lớp (ví dụ <b>308</b>).</li>
+<li><b>Báo cáo kết quả điểm danh (toàn bộ)</b> của lớp trên IU.</li>
+<li><b>Báo cáo Assignments Summary – digital workbook</b> từ Cambridge One.</li>
+<li><b>Điểm midterm và project</b> đã có.</li>
+<li><b>File Excel “Làm điểm”</b> có công thức được chuẩn bị sẵn (tài liệu Word nhắc tới file này nhưng không đính kèm trong tài liệu được cung cấp).</li></ul>
+<div class="note"><b>Phân biệt:</b> Hướng dẫn này chuyển các bước trong Word thành nội dung dễ thao tác trên web. Những lưu ý kiểm tra bổ sung được ghi riêng, không coi là yêu cầu có sẵn trong tài liệu.</div>
+<div class="actions"><button onclick="window.print()">In / lưu hướng dẫn PDF</button><a class="btn" href="index.html">Về trang rubric & quản lý điểm</a></div></section>
+<section class="panel" id="step1"><h2><span class="number">1</span>Tải bảng điểm gốc trên IU</h2>
+<div class="route"><span>IU</span><b>›</b><span>Nhập điểm giảng viên</span><b>›</b><span>LỚP HỌC PHẦN</span></div>
+<ol class="steps"><li>Đăng nhập vào hệ thống <b>IU</b>.</li><li>Mở chức năng <b>Nhập điểm giảng viên</b>.</li><li>Trong phần <b>LỚP HỌC PHẦN</b>, chọn <b>đúng học kỳ</b> và <b>đúng học phần</b> (cấp độ tương ứng).</li><li>Tìm lớp cần làm điểm và nhấn <b>Chọn</b>.</li><li>Nhấn <b>Tải bảng điểm</b>.</li><li>Lưu bảng điểm tải về bằng <b>tên lớp</b>, ví dụ: <code>308</code>.</li></ol>
+<p><b>Kết quả của bước này:</b> Có file bảng điểm gốc của lớp để điền kết quả rồi nhập ngược trở lại IU ở bước 6.</p></section>
+<section class="panel" id="step2"><h2><span class="number">2</span>Tính điểm chuyên cần (CC)</h2>
+<div class="route"><span>IU</span><b>›</b><span>Lịch giảng</span><b>›</b><span>Danh sách người học theo lớp</span><b>›</b><span>Báo cáo</span></div>
+<ol class="steps"><li>Trong IU, vào <b>Lịch giảng → Danh sách người học theo lớp</b>.</li>
+<li>Đánh dấu (tick) vào những lớp mình phụ trách.</li><li>Nhấn <b>Báo cáo</b> và chọn <b>Kết quả điểm danh (toàn bộ)</b>.</li><li>Với từng lớp, mở file kết quả điểm danh vừa tải.</li><li>Sao chép các cột được nêu trong tài liệu: <b>STT, MSV, Họ tên, C, K, P</b>.</li><li>Mở file Excel <b>“Làm điểm”</b>, chuyển đến sheet <b>CC</b>, dán dữ liệu vào đúng cột tương ứng.</li><li>Sử dụng các công thức đã thiết lập sẵn trong sheet <b>CC</b> để nhận <b>ĐIỂM CHUYÊN CẦN</b>.</li></ol>
+<table><thead><tr><th>Thông tin cần lấy từ báo cáo điểm danh</th><th>Đưa vào đâu?</th></tr></thead><tbody><tr><td>STT, MSV, Họ tên</td><td>Sheet CC của file “Làm điểm”</td></tr><tr><td>C, K, P</td><td>Các cột tương ứng trong sheet CC</td></tr></tbody></table>
+<div class="note warning">Tài liệu Word chỉ nêu tên các cột <b>C, K, P</b>, không giải thích cách quy đổi từng loại điểm danh thành điểm. Không tự tạo công thức quy đổi; sử dụng đúng công thức trong file Excel mẫu.</div></section>
+<section class="panel" id="step3"><h2><span class="number">3</span>Lấy điểm bài tập (BT) từ Cambridge One</h2>
+<div class="route"><span>Cambridge One</span><b>›</b><span>Actions</span><b>›</b><span>Manage reports</span><b>›</b><span>Create report</span><b>›</b><span>Assignments Summary</span></div>
+<ol class="steps"><li>Mở <b>lớp phụ trách</b> trong Cambridge One.</li><li>Vào <b>Actions → Manage reports → Create report</b>.</li><li>Chọn loại báo cáo <b>Assignments Summary</b>.</li><li>Tải thư mục báo cáo và chọn file có tên chứa <b>digital workbook</b>.</li><li>Mở báo cáo và sao chép <b>đúng 6 cột</b> bên dưới.</li><li>Dán các cột vào sheet <b>Cambridgeone</b> của file “Làm điểm” để nhận <b>ĐIỂM BT</b>.</li></ol>
+<table><thead><tr><th>STT</th><th>Tên cột lấy từ báo cáo</th></tr></thead><tbody>
+<tr><td>1</td><td>First name</td></tr><tr><td>2</td><td>Last name</td></tr><tr><td>3</td><td>Email</td></tr><tr><td>4</td><td>Class name</td></tr>
+<tr><td>5</td><td>Best score average of assigned activities</td></tr><tr><td>6</td><td>Percentage (%) of assigned activities completed</td></tr></tbody></table>
+<div class="note">Giữ nguyên tên và ý nghĩa các trường khi sao chép. Cách tính điểm BT dựa vào <b>công thức đã có trong file “Làm điểm”</b>; tài liệu Word không mô tả công thức tính chi tiết.</div></section>
+<section class="panel" id="step4"><h2><span class="number">4</span>Tổng hợp điểm kiểm tra giữa kỳ (KTGK)</h2>
+<ol class="steps"><li>Lấy <b>điểm midterm</b> và <b>điểm project</b> đã có sẵn.</li><li>Đưa dữ liệu vào phần <b>KTGK</b> của file làm điểm, theo cấu trúc/công thức của mẫu.</li></ol>
+<div class="note warning">Tài liệu gốc ghi “Chia giữa điểm midterm và project – lấy điểm đã có sẵn”, nhưng <b>không ghi tỷ lệ</b> giữa hai phần. Vì vậy hướng dẫn này không mặc định 50/50 hay một tỷ lệ khác.</div></section>
+<section class="panel" id="step5"><h2><span class="number">5</span>Tổng hợp điểm trong file Excel “Làm điểm”</h2>
+<ol class="steps"><li>Trong mẫu Excel “Làm điểm”, <b>copy sheet lớp có sẵn</b>.</li><li>Đổi tên sheet thành lớp đang thực hiện, ví dụ <b>308</b>.</li><li>Thay thông tin lớp/sinh viên theo các cột trong bảng bên dưới.</li><li>Dùng công thức <b>VLOOKUP</b> để lấy thông tin, đối chiếu và điền các cột điểm tương ứng theo cấu trúc file mẫu.</li><li>Kiểm tra dòng/công thức tính điểm tổng hợp áp dụng cho học phần đó.</li></ol>
+<table><thead><tr><th>STT</th><th>Mã sinh viên</th><th>Họ đệm</th><th>Tên</th><th>Ngày sinh</th><th>Lớp</th></tr></thead><tbody><tr><td>…</td><td>…</td><td>…</td><td>…</td><td>…</td><td>…</td></tr></tbody></table>
+<h3>Công thức tổng điểm được ghi trong tài liệu</h3><pre>CC*0.05 + BT*0.15 + KTGK*0.2 + NGHE*0.15 + NOI*0.15 + DOC*0.15 + VIET*0.15</pre>
+<table><thead><tr><th>Thành phần</th><th>Trọng số theo công thức</th></tr></thead><tbody>
+<tr><td>CC — Chuyên cần</td><td>5%</td></tr><tr><td>BT — Bài tập</td><td>15%</td></tr><tr><td>KTGK — Kiểm tra giữa kỳ</td><td>20%</td></tr><tr><td>NGHE</td><td>15%</td></tr><tr><td>NOI</td><td>15%</td></tr><tr><td>DOC</td><td>15%</td></tr><tr><td>VIET</td><td>15%</td></tr></tbody></table>
+<p class="muted">Tài liệu gắn ví dụ này với “Tiếng Anh cấp độ 3-3-1-25 (K4S2.L3.17)”. Công thức có tổng trọng số 100%; với học phần khác, cần đối chiếu công thức chính thức của học phần đó.</p>
+<h3>Ví dụ minh họa cú pháp VLOOKUP (bổ sung, không có trong Word)</h3>
+<pre>=VLOOKUP(B2,CC!$B:$G,6,FALSE)</pre>
+<p class="muted">Đây <b>chỉ là cú pháp minh họa</b>. Vị trí mã sinh viên, phạm vi tra cứu và số thứ tự cột trả về phải điều chỉnh theo file Excel “Làm điểm” thực tế; không sao chép nguyên công thức này nếu chưa kiểm tra cấu trúc sheet.</p></section>
+<section class="panel" id="step6"><h2><span class="number">6</span>Chuyển điểm về file IU và nhập điểm</h2>
+<ol class="steps"><li>Trong file Excel “Làm điểm”, sao chép các kết quả đã tổng hợp của lớp.</li><li>Trở lại <b>file bảng điểm gốc</b> đã tải từ IU ở bước 1 (ví dụ file <b>308</b>).</li><li>Dán kết quả bằng <b>Paste Values</b> — chỉ dán giá trị, không mang công thức VLOOKUP qua file IU.</li><li>Trên IU, vào <b>LỚP HỌC PHẦN</b>, chọn đúng <b>học kỳ</b> và <b>học phần/cấp độ</b>.</li><li>Nhấn <b>Chọn</b> tại lớp cần nhập điểm.</li><li>Nhấn <b>Nhập điểm qua file</b>.</li><li>Thực hiện thao tác <b>Import</b> và cuối cùng <b>Lưu</b>.</li></ol>
+<div class="note"><b>Điểm dễ nhầm:</b> File <b>“Làm điểm”</b> dùng để tổng hợp và tính toán. File <b>308</b> tải từ IU là file dùng để nhập kết quả vào IU sau khi đã <b>Paste Values</b>.</div></section>
+<section class="panel" id="checklist"><h2>Checklist trước khi nhập điểm</h2><p class="muted">Danh sách kiểm tra bổ sung để tránh lỗi thao tác; không phải danh sách ghi nguyên văn trong Word.</p>
+<label class="check"><input type="checkbox">Đã chọn đúng học kỳ, học phần/cấp độ và lớp trên IU.</label>
+<label class="check"><input type="checkbox">Đã lấy báo cáo điểm danh (toàn bộ), đúng từng lớp.</label>
+<label class="check"><input type="checkbox">Đã lấy báo cáo Cambridge One có “digital workbook”.</label>
+<label class="check"><input type="checkbox">Đã đối chiếu MSV và tên khi sử dụng VLOOKUP.</label>
+<label class="check"><input type="checkbox">Đã kiểm tra tỷ lệ KTGK và công thức học phần trước khi tổng hợp.</label>
+<label class="check"><input type="checkbox">Đã dán chỉ giá trị (Paste Values) vào file điểm IU.</label>
+<label class="check"><input type="checkbox">Đã thực hiện Import và Lưu trên IU.</label>
+<div class="actions"><button class="secondary" onclick="document.querySelectorAll('#checklist input').forEach(x=>x.checked=false)">Bỏ đánh dấu</button><button onclick="window.print()">In / lưu PDF</button></div></section>
+<section class="panel" id="reference"><h2>Đối chiếu với file Word đã gửi</h2>
+<p>Hướng dẫn dựa trên tài liệu <b>“Cách làm điểm(1).docx”</b> (2 trang) mà bạn cung cấp. Nội dung được diễn giải lại theo thứ tự thao tác, giữ nguyên tên menu, tên sheet, danh sách cột và công thức.</p>
+<p><b>Không có trong file Word:</b> ảnh chụp màn hình IU/Cambridge One, file Excel mẫu “Làm điểm”, công thức quy đổi CC/BT, tỷ lệ tính KTGK hoặc cấu trúc chính xác của bảng tra VLOOKUP. Do đó, trang không tự tạo dữ liệu hoặc công thức chi tiết ở những phần này.</p></section>
+<footer>CMC Writing Assessment Hub · Hướng dẫn làm điểm · Nguồn: file Word do người dùng cung cấp</footer>
+</main></div></body></html>
